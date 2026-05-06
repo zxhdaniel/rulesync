@@ -226,6 +226,7 @@ export const GITIGNORE_ENTRY_REGISTRY: ReadonlyArray<GitignoreEntryTag> = [
   { target: "qoder", feature: "commands", entry: "**/.qoder/commands/" },
   { target: "qoder", feature: "subagents", entry: "**/.qoder/agents/" },
   { target: "qoder", feature: "skills", entry: "**/.qoder/skills/" },
+  { target: "qoder", feature: "hooks", entry: "**/.qoder/settings.json" },
 
   // Qwen Code
   { target: "qwencode", feature: "rules", entry: "**/QWEN.md" },
